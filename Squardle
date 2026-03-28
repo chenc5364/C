@@ -1,0 +1,34 @@
+#include <bits/stdc++.h>
+using namespace std;
+int main() {
+vector<string> actual(3), guess(3); //actual stores correct, guess stores bessies guess
+    for (int i = 0; i < 3; ++i) cin >> actual[i];
+    for (int i = 0; i < 3; ++i) cin >> guess[i];
+
+    int correct = 0;
+    unordered_map<char, int> actualFreq, guessFreq; //actualfreq= # of wrong letters in actual grid     guessfreq= # of wrong letters in the guessed grid
+    //if you give it a letter, it willshow how many times it apears
+    //Count correct positions and build frequency maps for mismatches
+    for (int i = 0; i < 3; ++i) {
+        for (int j = 0; j < 3; ++j) {
+            if (actual[i][j] == guess[i][j]) { //if letters match at ij then it is correct match
+                ++correct;
+            } else {
+                actualFreq[actual[i][j]]++; //add acutall letter
+                guessFreq[guess[i][j]]++; //add guess letter
+            }
+        }
+    }
+
+    //Count misplaced letters (min of frequency in actual and guess)
+    int misplaced = 0;
+    for (auto& entry : guessFreq) {
+        char letter = entry.first;
+        int countInGuess = entry.second; //Count how many times it occurs in the wrong place in the guess.
+        int countInActual = actualFreq[letter]; //Count how many times it occurs in the wrong place in the actual.
+        misplaced += min(countInGuess, countInActual); //only count min
+    }
+
+    cout << correct << '\n';
+    cout << misplaced;
+}

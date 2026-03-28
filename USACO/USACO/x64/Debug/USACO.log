@@ -1,0 +1,15 @@
+﻿  USACO.cpp
+C:\Project\C\USACO\USACO\USACO.cpp(9,10): error C2039: 'vector': is not a member of 'std'
+C:\Project\C\USACO\USACO\USACO.cpp(9,10): error C2065: 'vector': undeclared identifier
+C:\Project\C\USACO\USACO\USACO.cpp(9,17): error C2062: type 'int' unexpected
+C:\Project\C\USACO\USACO\USACO.cpp(10,16): error C2131: expression did not evaluate to a constant
+C:\Project\C\USACO\USACO\USACO.cpp(10,29): error C2131: expression did not evaluate to a constant
+C:\Project\C\USACO\USACO\USACO.cpp(10,42): error C2131: expression did not evaluate to a constant
+C:\Project\C\USACO\USACO\USACO.cpp(12,34): warning C4552: '>>': result of expression not used
+C:\Project\C\USACO\USACO\USACO.cpp(14,13): error C2065: 'none': undeclared identifier
+C:\Project\C\USACO\USACO\USACO.cpp(18,26): error C2065: 'none': undeclared identifier
+C:\Project\C\USACO\USACO\USACO.cpp(19,25): error C2065: 'none': undeclared identifier
+C:\Project\C\USACO\USACO\USACO.cpp(24,20): error C2672: 'std::max': no matching overloaded function found
+C:\Project\C\USACO\USACO\USACO.cpp(25,20): error C2672: 'std::min': no matching overloaded function found
+C:\Project\C\USACO\USACO\USACO.cpp(41,20): error C2672: 'std::max': no matching overloaded function found
+C:\Project\C\USACO\USACO\USACO.cpp(42,20): error C2672: 'std::min': no matching overloaded function found
